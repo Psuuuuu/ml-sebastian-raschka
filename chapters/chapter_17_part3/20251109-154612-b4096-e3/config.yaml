@@ -1,0 +1,15 @@
+batch_size: 4096
+critic_iterations: 5
+image_path: ./data
+image_size: !!python/tuple
+- 28
+- 28
+lambda_gp: 10.0
+mode_z: uniform
+n_filters: 32
+num_epochs: 3
+num_workers: 2
+persistent_workers: true
+pin_memory: true
+prefetch_factor: 10
+z_size: 100

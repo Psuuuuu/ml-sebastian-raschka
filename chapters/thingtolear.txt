@@ -1,0 +1,32 @@
+1) Cacheing Dataloader in ram
+
+all_images = mnist_dataset.data.float() / 255.0
+all_images = all_images.unsqueeze(1)
+all_labels = mnist_dataset.targets
+
+# Apply transforms once
+all_images = transforms.ToTensor()(all_images)  # if you have custom transform
+
+# Make subsets
+train_indices = torch.arange(10000, len(all_images))
+valid_indices = torch.arange(10000)
+
+train_dl = DataLoader(TensorDataset(all_images[train_indices], all_labels[train_indices]), batch_size=64, shuffle=True)
+valid_dl = DataLoader(TensorDataset(all_images[valid_indices], all_labels[valid_indices]), batch_size=64, shuffle=False)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+conda remove --name pyml --all
+conda create -n pyml python=3.11 -y
+

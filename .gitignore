@@ -216,3 +216,46 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+## custom---------
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# PyTorch / ML checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# TensorBoard / Lightning logs
+lightning_logs/
+events.out.tfevents.*
+
+# Training outputs
+results.svg
+*.gif
+
+# Generated images
+*.png
+*.jpg
+*.jpeg
+
+# Windows metadata files from WSL/NTFS
+*:Zone.Identifier
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE/editor
+.vscode/
+.idea/

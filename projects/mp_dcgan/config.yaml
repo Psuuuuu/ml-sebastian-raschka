@@ -1,0 +1,30 @@
+# config.yaml
+paths:
+    data: "../../chapters/data"
+    output_dir: "./outputs"
+
+training:
+    num_epochs: 10
+    batch_size: 1024
+    z_size: 100
+    n_filters: 32
+    mode_z: "uniform"
+    learning_rate_g: !!float 3e-4
+    learning_rate_d: !!float 2e-4
+
+image:
+    size: [28, 28]
+
+system:
+    seed: 1
+    device: "cuda"  # or "auto" to let the code choose
+    use_mixed_precision: false  # turn AMP on/off here
+visualization:
+    # selected_epochs: [1, 2, 4, 10, 50, 100]
+    selected_epochs: [1, 2, 3, 5, 7, 10]
+
+dataloader:
+    num_workers: 2
+    pin_memory: true
+    prefetch_factor: 10
+    persistent_workers: true
